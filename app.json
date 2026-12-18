@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "CropCare",
+    "slug": "cropcare",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow CropCare to access leaf photos for disease analysis.",
+          "cameraPermission": "Allow CropCare to use your camera to photograph leaves."
+        }
+      ],
+      "expo-font"
+    ],
+    "android": {
+      "package": "com.cropcare.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.cropcare.app"
+    }
+  }
+}
